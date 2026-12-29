@@ -6,6 +6,7 @@
 // Copyright 2009-2011  Saarland University;  Microsoft Corporation
 
 #include <errno.h>
+#include <stdlib.h>
 
 #include <cstdint>
 #include <limits>
